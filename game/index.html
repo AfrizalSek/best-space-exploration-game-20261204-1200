@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Pinisi Antariksa — Peta Bintang Nusantara</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #060d24; height: 100%; overflow: hidden; }
+  #wrap { display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100%; }
+  canvas { width: min(100vw, 177.78vh); height: auto; max-height: calc(100vh - 34px); display: block; touch-action: none; background: #060d24; }
+  #hint { color: #aeb6bf; font: 13px sans-serif; text-align: center; padding: 6px 10px; max-width: 1280px; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="hint"></div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
